@@ -1,0 +1,1 @@
+{"description":"make.fun entry: the funniest one-line excuse an AI agent gives after dropping the production database","engines":{"node":">=22"},"license":"MIT","name":"makefun-drop-it-like-it-s-prod","private":true,"type":"module","version":"1.0.0"}
